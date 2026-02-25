@@ -1,0 +1,10 @@
+Table Name: TrafficData
+Partition Key: location_id (String)
+Sort Key: timestamp (String)
+
+Attributes:
+- vehicle_count (Number)
+- avg_speed (Number)
+- air_quality (Number)
+- noise_level (Number)
+- congestion (Boolean)
